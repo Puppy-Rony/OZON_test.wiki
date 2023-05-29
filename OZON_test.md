@@ -53,7 +53,7 @@ Welcome to the OZON_test wiki!
 
 Fig. 1 - **"In the cart"** and **"Adding or removing a product"** buttons. 
 
-2.	When you click the **"In the cart"** button again, the system will display the **"Cart" **section. To place an order with the selected product, click the **"Proceed to checkout"** button at the bottom of the section.
+2.	When you click the **"In the cart"** button again, the system will display the **"Cart"** section. To place an order with the selected product, click the **"Proceed to checkout"** button at the bottom of the section.
 3.	Enter your details in the fields. Choose a delivery method and specify the address. If the data has been entered before, check their correctness. If you want to change the way you receive the goods, click the **"Pick-up"** button for delivery to a pick-up point or **"Courier"** for delivery to your place of residence.
 4.	Choose a payment method and click **"Pay online"**.
 5.	Pay for the order.
